@@ -1,0 +1,22 @@
+- ~~Better handling of received items~~ (need more testing) 
+- ~~Save local location progress~~ (mostly done but could improve the storage part of it)
+- ~~Add all locations~~ 
+- Add nomes as checks
+- ~~Detect game completion & release~~ 
+- ~~Archipelago connection form~~ (rip extra button for now)
+- Add deathlink
+- Add traps
+- Add different goals
+- Allow for more yaml settings (dlc for example)
+- ~~Unlock chapter selection & all chapters by default~~
+- Add steam achievements as checks
+- ~~Prevent player from going chapter to chapter in game~~
+- Lock the mirror behind a check
+- Add cosmetics as items
+- Add DLC detection
+- ~~Add a starting chapter~~
+- ~~Clean the code~~ (although there is still room for improvement)
+- Add in game popup about items you receive/pickup
+- Add connection success message in game
+- Migrate UE4SS version to latest
+

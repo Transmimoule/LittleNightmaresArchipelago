@@ -1,0 +1,16 @@
+# ue4ss static version
+UE4SS/
+
+# Client
+Client/scripts/extra_archi_main.lua
+Client/scripts/info.txt
+
+# Local
+LocalStuff/
+
+# Archipelago
+Archipelago/*
+!Archipelago/worlds/
+Archipelago/worlds/*
+!Archipelago/worlds/little_nightmares
+Archipelago/worlds/little_nightmares/__pycache__/
