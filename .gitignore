@@ -12,3 +12,6 @@ Archipelago/*
 Archipelago/worlds/*
 !Archipelago/worlds/little_nightmares
 Archipelago/worlds/little_nightmares/__pycache__/
+
+# Releases
+Releases/

@@ -40,7 +40,7 @@ class APLittleNightmaresItem(Item):
     game = "Little Nightmares"
 
 def get_random_filler_item_name(world: APLittleNightmaresWorld) -> str:
-    return "Nome"
+    return "Food"
 
 def create_item_with_correct_classification(world: APLittleNightmaresWorld, name: str) -> APLittleNightmaresItem:
     classification = DEFAULT_ITEM_CLASSIFICATIONS[name]
